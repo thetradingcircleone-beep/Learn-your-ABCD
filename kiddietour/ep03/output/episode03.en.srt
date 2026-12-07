@@ -1,0 +1,956 @@
+1
+00:00:09,200 --> 00:00:13,463
+Elly: Hello, my little explorers! Welcome to KiddieTour!
+
+2
+00:00:13,663 --> 00:00:16,523
+Elly: What a beautiful morning in my garden!
+
+3
+00:00:18,523 --> 00:00:22,004
+Elly: Ooh! What is that? Something is glowing!
+
+4
+00:00:25,204 --> 00:00:29,740
+Elly: Wow! A magical letter! I wonder who sent this to me!
+
+5
+00:00:30,440 --> 00:00:34,292
+Queen Lumi: Dear Elly! The Alphabet Kingdom has lost all its letters!
+
+6
+00:00:34,492 --> 00:00:38,646
+Queen Lumi: Please help us find A to Z, before the magical rainbow disappears!
+
+7
+00:00:39,246 --> 00:00:43,106
+Elly: Oh no! The letters are lost? I must help!
+
+8
+00:00:43,306 --> 00:00:45,552
+Elly: Friends! Come quickly!
+
+9
+00:00:47,352 --> 00:00:48,484
+Rio: We're here, Elly!
+
+10
+00:00:49,884 --> 00:00:51,391
+Mia: Hello! I'm Mia!
+
+11
+00:00:52,991 --> 00:00:54,968
+Leo: And I'm Leo! Roar!
+
+12
+00:00:56,368 --> 00:00:58,784
+Gigi: Gigi is ready too! Hee hee!
+
+13
+00:01:08,884 --> 00:01:12,039
+Elly: Look! A magical rainbow portal!
+
+14
+00:01:12,239 --> 00:01:13,945
+Gigi: Ooh, it's sparkly!
+
+15
+00:01:14,145 --> 00:01:17,721
+Elly: Today, we are going on a magical adventure!
+
+16
+00:01:17,921 --> 00:01:21,503
+Elly: Can you help me find all the letters from A to Z?
+
+17
+00:01:22,003 --> 00:01:23,266
+Elly: Are you ready?
+
+18
+00:01:25,666 --> 00:01:26,950
+Everyone: Let's go!
+
+19
+00:01:33,950 --> 00:01:36,979
+Elly: Wow! This is the Alphabet Kingdom!
+
+20
+00:01:37,179 --> 00:01:39,514
+Mia: But look! The letters are all gone!
+
+21
+00:01:40,714 --> 00:01:42,921
+Rio: We have twenty-six letters to find!
+
+22
+00:01:43,121 --> 00:01:48,991
+Elly: Come on, little explorers! Let's find all the missing letters from A to Z!
+
+23
+00:01:53,291 --> 00:01:57,254
+Elly: Look! A magic letter! What letter is this?
+
+24
+00:01:58,654 --> 00:02:01,054
+Elly: It's A! A says ah!
+
+25
+00:02:02,054 --> 00:02:05,079
+Elly: A for Apple! Apple... Apple!
+
+26
+00:02:05,279 --> 00:02:08,310
+Leo: Crunch, crunch! A yummy red apple!
+
+27
+00:02:08,510 --> 00:02:10,116
+Elly: Can you say Apple?
+
+28
+00:02:13,116 --> 00:02:14,171
+Everyone: Apple!
+
+29
+00:02:14,371 --> 00:02:15,476
+Elly: Amazing!
+
+30
+00:02:19,676 --> 00:02:22,182
+Elly: Ooh! What letter can you see?
+
+31
+00:02:23,582 --> 00:02:26,192
+Elly: It's B! B says buh!
+
+32
+00:02:27,192 --> 00:02:30,261
+Elly: B for Ball! Ball... Ball!
+
+33
+00:02:30,461 --> 00:02:32,630
+Rio: Bounce, bounce! Catch the ball!
+
+34
+00:02:32,830 --> 00:02:34,309
+Elly: Can you say Ball?
+
+35
+00:02:37,309 --> 00:02:38,346
+Everyone: Ball!
+
+36
+00:02:38,546 --> 00:02:39,915
+Elly: Great job!
+
+37
+00:02:44,115 --> 00:02:47,142
+Elly: Look up there! Do you know this letter?
+
+38
+00:02:48,542 --> 00:02:51,229
+Elly: It's C! C says kuh!
+
+39
+00:02:52,229 --> 00:02:54,956
+Elly: C for Cat! Cat... Cat!
+
+40
+00:02:55,156 --> 00:02:57,742
+Mia: Meow! The kitten loves to play!
+
+41
+00:02:57,942 --> 00:02:59,540
+Elly: Can you say Cat?
+
+42
+00:03:02,540 --> 00:03:03,534
+Everyone: Cat!
+
+43
+00:03:03,734 --> 00:03:04,838
+Elly: Wonderful!
+
+44
+00:03:09,038 --> 00:03:11,958
+Elly: What letter is this, little explorer?
+
+45
+00:03:13,358 --> 00:03:15,881
+Elly: It's D! D says duh!
+
+46
+00:03:16,881 --> 00:03:20,240
+Elly: D for Dog! Dog... Dog!
+
+47
+00:03:20,440 --> 00:03:23,494
+Gigi: Woof, woof! The puppy wags his tail!
+
+48
+00:03:23,694 --> 00:03:25,388
+Elly: Can you say Dog?
+
+49
+00:03:28,388 --> 00:03:29,504
+Everyone: Dog!
+
+50
+00:03:29,704 --> 00:03:30,863
+Elly: Super!
+
+51
+00:03:35,063 --> 00:03:39,026
+Elly: Look! A magic letter! What letter is this?
+
+52
+00:03:40,426 --> 00:03:42,770
+Elly: It's E! E says eh!
+
+53
+00:03:43,770 --> 00:03:47,333
+Elly: E for Elephant! Elephant... Elephant!
+
+54
+00:03:47,533 --> 00:03:50,274
+Leo: Elly is an elephant too! Splash!
+
+55
+00:03:50,474 --> 00:03:52,225
+Elly: Can you say Elephant?
+
+56
+00:03:55,225 --> 00:03:56,503
+Everyone: Elephant!
+
+57
+00:03:56,703 --> 00:03:58,587
+Elly: Yay! You did it!
+
+58
+00:04:02,787 --> 00:04:05,293
+Elly: Ooh! What letter can you see?
+
+59
+00:04:06,693 --> 00:04:10,631
+Elly: It's F! F says fff!
+
+60
+00:04:11,631 --> 00:04:15,140
+Elly: F for Fish! Fish... Fish!
+
+61
+00:04:15,340 --> 00:04:18,294
+Mia: Swish, swish! The fish swim in the sea!
+
+62
+00:04:18,494 --> 00:04:20,292
+Elly: Can you say Fish?
+
+63
+00:04:23,292 --> 00:04:24,390
+Everyone: Fish!
+
+64
+00:04:24,590 --> 00:04:26,093
+Elly: Fantastic!
+
+65
+00:04:30,293 --> 00:04:33,320
+Elly: Look up there! Do you know this letter?
+
+66
+00:04:34,720 --> 00:04:37,399
+Elly: It's G! G says guh!
+
+67
+00:04:38,399 --> 00:04:41,844
+Elly: G for Grapes! Grapes... Grapes!
+
+68
+00:04:42,044 --> 00:04:44,533
+Gigi: Purple grapes! Yum, yum!
+
+69
+00:04:44,733 --> 00:04:46,437
+Elly: Can you say Grapes?
+
+70
+00:04:49,437 --> 00:04:50,617
+Everyone: Grapes!
+
+71
+00:04:50,817 --> 00:04:51,904
+Elly: Brilliant!
+
+72
+00:04:56,104 --> 00:04:59,023
+Elly: What letter is this, little explorer?
+
+73
+00:05:00,423 --> 00:05:02,957
+Elly: It's H! H says huh!
+
+74
+00:05:03,957 --> 00:05:07,580
+Elly: H for House! House... House!
+
+75
+00:05:07,780 --> 00:05:09,539
+Rio: Knock, knock! What a pretty house!
+
+76
+00:05:09,739 --> 00:05:11,603
+Elly: Can you say House?
+
+77
+00:05:14,603 --> 00:05:15,903
+Everyone: House!
+
+78
+00:05:16,103 --> 00:05:17,238
+Elly: Well done!
+
+79
+00:05:21,438 --> 00:05:25,401
+Elly: Look! A magic letter! What letter is this?
+
+80
+00:05:26,801 --> 00:05:29,257
+Elly: It's I! I says ih!
+
+81
+00:05:30,257 --> 00:05:34,427
+Elly: I for Ice Cream! Ice Cream... Ice Cream!
+
+82
+00:05:34,627 --> 00:05:37,668
+Mia: Ice cream! Cold and sweet! Mmm!
+
+83
+00:05:37,868 --> 00:05:39,855
+Elly: Can you say Ice Cream?
+
+84
+00:05:42,855 --> 00:05:44,247
+Everyone: Ice Cream!
+
+85
+00:05:44,447 --> 00:05:45,552
+Elly: Amazing!
+
+86
+00:05:49,752 --> 00:05:52,258
+Elly: Ooh! What letter can you see?
+
+87
+00:05:53,658 --> 00:05:56,236
+Elly: It's J! J says juh!
+
+88
+00:05:57,236 --> 00:06:00,850
+Elly: J for Juice! Juice... Juice!
+
+89
+00:06:01,050 --> 00:06:03,752
+Leo: Glug, glug! Fresh orange juice!
+
+90
+00:06:03,952 --> 00:06:05,585
+Elly: Can you say Juice?
+
+91
+00:06:08,585 --> 00:06:09,846
+Everyone: Juice!
+
+92
+00:06:10,046 --> 00:06:11,416
+Elly: Great job!
+
+93
+00:06:15,616 --> 00:06:18,642
+Elly: Look up there! Do you know this letter?
+
+94
+00:06:20,042 --> 00:06:22,452
+Elly: It's K! K says kuh!
+
+95
+00:06:23,452 --> 00:06:26,268
+Elly: K for Kite! Kite... Kite!
+
+96
+00:06:26,468 --> 00:06:28,546
+Rio: Whoosh! The kite flies up high!
+
+97
+00:06:28,746 --> 00:06:30,329
+Elly: Can you say Kite?
+
+98
+00:06:33,329 --> 00:06:34,359
+Everyone: Kite!
+
+99
+00:06:34,559 --> 00:06:35,718
+Elly: Super!
+
+100
+00:06:39,918 --> 00:06:42,838
+Elly: What letter is this, little explorer?
+
+101
+00:06:44,238 --> 00:06:47,049
+Elly: It's L! L says lll!
+
+102
+00:06:48,049 --> 00:06:51,459
+Elly: L for Lion! Lion... Lion!
+
+103
+00:06:51,659 --> 00:06:54,131
+Leo: That's me! I'm a lion! Roar!
+
+104
+00:06:54,331 --> 00:06:55,919
+Elly: Can you say Lion?
+
+105
+00:06:58,919 --> 00:07:00,055
+Everyone: Lion!
+
+106
+00:07:00,255 --> 00:07:01,360
+Elly: Wonderful!
+
+107
+00:07:05,560 --> 00:07:09,523
+Elly: Look! A magic letter! What letter is this?
+
+108
+00:07:10,923 --> 00:07:13,697
+Elly: It's M! M says mmm!
+
+109
+00:07:14,697 --> 00:07:17,566
+Elly: M for Moon! Moon... Moon!
+
+110
+00:07:17,766 --> 00:07:20,046
+Gigi: The moon is shining in the night sky!
+
+111
+00:07:20,246 --> 00:07:21,691
+Elly: Can you say Moon?
+
+112
+00:07:24,691 --> 00:07:25,827
+Everyone: Moon!
+
+113
+00:07:26,027 --> 00:07:27,530
+Elly: Fantastic!
+
+114
+00:07:31,730 --> 00:07:34,236
+Elly: Ooh! What letter can you see?
+
+115
+00:07:35,636 --> 00:07:38,395
+Elly: It's N! N says nnn!
+
+116
+00:07:39,395 --> 00:07:42,706
+Elly: N for Nest! Nest... Nest!
+
+117
+00:07:42,906 --> 00:07:46,328
+Mia: Tweet, tweet! A baby bird in a cosy nest!
+
+118
+00:07:46,528 --> 00:07:48,271
+Elly: Can you say Nest?
+
+119
+00:07:51,271 --> 00:07:52,360
+Everyone: Nest!
+
+120
+00:07:52,560 --> 00:07:53,646
+Elly: Brilliant!
+
+121
+00:07:57,846 --> 00:08:00,873
+Elly: Look up there! Do you know this letter?
+
+122
+00:08:02,273 --> 00:08:04,669
+Elly: It's O! O says aw!
+
+123
+00:08:05,669 --> 00:08:09,099
+Elly: O for Orange! Orange... Orange!
+
+124
+00:08:09,299 --> 00:08:12,130
+Leo: Pick, pick! A round orange orange!
+
+125
+00:08:12,330 --> 00:08:13,995
+Elly: Can you say Orange?
+
+126
+00:08:16,995 --> 00:08:18,222
+Everyone: Orange!
+
+127
+00:08:18,422 --> 00:08:19,557
+Elly: Well done!
+
+128
+00:08:23,757 --> 00:08:26,677
+Elly: What letter is this, little explorer?
+
+129
+00:08:28,077 --> 00:08:30,580
+Elly: It's P! P says puh!
+
+130
+00:08:31,580 --> 00:08:34,749
+Elly: P for Parrot! Parrot... Parrot!
+
+131
+00:08:34,949 --> 00:08:37,027
+Polly: Hello! Hello! Polly wants to play!
+
+132
+00:08:37,227 --> 00:08:38,891
+Elly: Can you say Parrot?
+
+133
+00:08:41,891 --> 00:08:42,995
+Everyone: Parrot!
+
+134
+00:08:43,195 --> 00:08:44,300
+Elly: Amazing!
+
+135
+00:08:48,500 --> 00:08:52,463
+Elly: Look! A magic letter! What letter is this?
+
+136
+00:08:53,863 --> 00:08:56,552
+Elly: It's Q! Q says kwuh!
+
+137
+00:08:57,552 --> 00:09:00,552
+Elly: Q for Queen! Queen... Queen!
+
+138
+00:09:00,752 --> 00:09:03,901
+Queen Lumi: Hello, Elly! Here is a magic letter for you!
+
+139
+00:09:04,101 --> 00:09:05,659
+Elly: Can you say Queen?
+
+140
+00:09:08,659 --> 00:09:09,634
+Everyone: Queen!
+
+141
+00:09:09,834 --> 00:09:11,203
+Elly: Great job!
+
+142
+00:09:15,403 --> 00:09:17,909
+Elly: Ooh! What letter can you see?
+
+143
+00:09:19,309 --> 00:09:22,107
+Elly: It's R! R says rrr!
+
+144
+00:09:23,107 --> 00:09:26,401
+Elly: R for Rainbow! Rainbow... Rainbow!
+
+145
+00:09:26,601 --> 00:09:28,938
+Gigi: Let's walk across the rainbow bridge!
+
+146
+00:09:29,138 --> 00:09:30,838
+Elly: Can you say Rainbow?
+
+147
+00:09:33,838 --> 00:09:35,036
+Everyone: Rainbow!
+
+148
+00:09:35,236 --> 00:09:36,395
+Elly: Super!
+
+149
+00:09:40,595 --> 00:09:43,622
+Elly: Look up there! Do you know this letter?
+
+150
+00:09:45,022 --> 00:09:48,088
+Elly: It's S! S says sss!
+
+151
+00:09:49,088 --> 00:09:52,038
+Elly: S for Sun! Sun... Sun!
+
+152
+00:09:52,238 --> 00:09:54,488
+Rio: The sun is big and bright and warm!
+
+153
+00:09:54,688 --> 00:09:56,279
+Elly: Can you say Sun?
+
+154
+00:09:59,279 --> 00:10:00,298
+Everyone: Sun!
+
+155
+00:10:00,498 --> 00:10:01,603
+Elly: Wonderful!
+
+156
+00:10:05,803 --> 00:10:08,722
+Elly: What letter is this, little explorer?
+
+157
+00:10:10,122 --> 00:10:12,760
+Elly: It's T! T says tuh!
+
+158
+00:10:13,760 --> 00:10:16,768
+Elly: T for Tiger! Tiger... Tiger!
+
+159
+00:10:16,968 --> 00:10:19,862
+Leo: Jump, tiger, jump! Hee hee!
+
+160
+00:10:20,062 --> 00:10:21,668
+Elly: Can you say Tiger?
+
+161
+00:10:24,668 --> 00:10:25,749
+Everyone: Tiger!
+
+162
+00:10:25,949 --> 00:10:27,452
+Elly: Fantastic!
+
+163
+00:10:31,652 --> 00:10:35,615
+Elly: Look! A magic letter! What letter is this?
+
+164
+00:10:37,015 --> 00:10:39,423
+Elly: It's U! U says uh!
+
+165
+00:10:40,423 --> 00:10:43,701
+Elly: U for Umbrella! Umbrella... Umbrella!
+
+166
+00:10:43,901 --> 00:10:46,550
+Mia: Pitter patter, rain! Open the umbrella!
+
+167
+00:10:46,750 --> 00:10:48,386
+Elly: Can you say Umbrella?
+
+168
+00:10:51,386 --> 00:10:52,605
+Everyone: Umbrella!
+
+169
+00:10:52,805 --> 00:10:53,891
+Elly: Brilliant!
+
+170
+00:10:58,091 --> 00:11:00,597
+Elly: Ooh! What letter can you see?
+
+171
+00:11:01,997 --> 00:11:04,989
+Elly: It's V! V says vvv!
+
+172
+00:11:05,989 --> 00:11:08,833
+Elly: V for Van! Van... Van!
+
+173
+00:11:09,033 --> 00:11:11,332
+Rio: Beep, beep! All aboard the magic van!
+
+174
+00:11:11,532 --> 00:11:13,084
+Elly: Can you say Van?
+
+175
+00:11:16,084 --> 00:11:17,029
+Everyone: Van!
+
+176
+00:11:17,229 --> 00:11:18,364
+Elly: Well done!
+
+177
+00:11:22,564 --> 00:11:25,591
+Elly: Look up there! Do you know this letter?
+
+178
+00:11:26,991 --> 00:11:30,170
+Elly: It's W! W says wuh!
+
+179
+00:11:31,170 --> 00:11:35,531
+Elly: W for Watermelon! Watermelon... Watermelon!
+
+180
+00:11:35,731 --> 00:11:37,891
+Gigi: Chop! Let's share the watermelon!
+
+181
+00:11:38,091 --> 00:11:39,913
+Elly: Can you say Watermelon?
+
+182
+00:11:42,913 --> 00:11:44,432
+Everyone: Watermelon!
+
+183
+00:11:44,632 --> 00:11:45,736
+Elly: Amazing!
+
+184
+00:11:49,936 --> 00:11:52,856
+Elly: What letter is this, little explorer?
+
+185
+00:11:54,256 --> 00:11:58,361
+Elly: It's X! In xylophone, X says zzz!
+
+186
+00:11:59,361 --> 00:12:03,557
+Elly: X for Xylophone! Xylophone... Xylophone!
+
+187
+00:12:03,757 --> 00:12:06,547
+Mia: Ding, ding, ding! Let's make music!
+
+188
+00:12:06,747 --> 00:12:08,625
+Elly: Can you say Xylophone?
+
+189
+00:12:11,625 --> 00:12:13,077
+Everyone: Xylophone!
+
+190
+00:12:13,277 --> 00:12:14,646
+Elly: Great job!
+
+191
+00:12:18,846 --> 00:12:22,809
+Elly: Look! A magic letter! What letter is this?
+
+192
+00:12:24,209 --> 00:12:26,840
+Elly: It's Y! Y says yuh!
+
+193
+00:12:27,840 --> 00:12:31,378
+Elly: Y for Yo-Yo! Yo-Yo... Yo-Yo!
+
+194
+00:12:31,578 --> 00:12:34,134
+Rio: Up and down! Up and down goes the yo-yo!
+
+195
+00:12:34,334 --> 00:12:36,002
+Elly: Can you say Yo-Yo?
+
+196
+00:12:39,002 --> 00:12:40,237
+Everyone: Yo-Yo!
+
+197
+00:12:40,437 --> 00:12:41,596
+Elly: Super!
+
+198
+00:12:45,796 --> 00:12:48,303
+Elly: Ooh! What letter can you see?
+
+199
+00:12:49,703 --> 00:12:52,838
+Elly: It's Z! Z says zzz!
+
+200
+00:12:53,838 --> 00:12:57,344
+Elly: Z for Zebra! Zebra... Zebra!
+
+201
+00:12:57,544 --> 00:13:00,260
+Leo: Let's dance with the zebra! Hooray!
+
+202
+00:13:00,460 --> 00:13:02,150
+Elly: Can you say Zebra?
+
+203
+00:13:05,150 --> 00:13:06,388
+Everyone: Zebra!
+
+204
+00:13:06,588 --> 00:13:08,584
+Elly: You did it! Hooray!
+
+205
+00:13:14,084 --> 00:13:18,110
+Elly: We found them all! Every letter, from A to Z!
+
+206
+00:13:25,510 --> 00:13:31,120
+Queen Lumi: Thank you, Elly! Thank you, friends! The Alphabet Kingdom is magical again!
+
+207
+00:13:31,320 --> 00:13:34,573
+Queen Lumi: And thank you, little explorers! You were wonderful!
+
+208
+00:13:35,173 --> 00:13:41,630
+Elly: Wow! We learned all the letters from A to Z! You were amazing, little explorers!
+
+209
+00:13:42,130 --> 00:13:45,085
+Elly: Let's do the alphabet dance together!
+
+210
+00:13:45,685 --> 00:13:46,695
+Everyone: A!
+
+211
+00:13:46,945 --> 00:13:47,867
+Everyone: B!
+
+212
+00:13:48,117 --> 00:13:49,131
+Everyone: C!
+
+213
+00:13:49,381 --> 00:13:50,302
+Everyone: D!
+
+214
+00:13:50,552 --> 00:13:51,411
+Everyone: E!
+
+215
+00:13:51,661 --> 00:13:53,010
+Everyone: F!
+
+216
+00:13:53,260 --> 00:13:54,201
+Everyone: G!
+
+217
+00:13:54,451 --> 00:13:55,482
+Everyone: H!
+
+218
+00:13:55,732 --> 00:13:56,711
+Everyone: I!
+
+219
+00:13:56,961 --> 00:13:57,926
+Everyone: J!
+
+220
+00:13:58,176 --> 00:13:59,130
+Everyone: K!
+
+221
+00:13:59,380 --> 00:14:00,350
+Everyone: L!
+
+222
+00:14:00,600 --> 00:14:01,558
+Everyone: M!
+
+223
+00:14:01,808 --> 00:14:02,944
+Everyone: N!
+
+224
+00:14:03,194 --> 00:14:04,140
+Everyone: O!
+
+225
+00:14:04,390 --> 00:14:05,338
+Everyone: P!
+
+226
+00:14:05,588 --> 00:14:06,508
+Everyone: Q!
+
+227
+00:14:06,758 --> 00:14:07,707
+Everyone: R!
+
+228
+00:14:07,957 --> 00:14:08,889
+Everyone: S!
+
+229
+00:14:09,139 --> 00:14:10,035
+Everyone: T!
+
+230
+00:14:10,285 --> 00:14:11,209
+Everyone: U!
+
+231
+00:14:11,459 --> 00:14:12,366
+Everyone: V!
+
+232
+00:14:12,616 --> 00:14:13,938
+Everyone: W!
+
+233
+00:14:14,188 --> 00:14:15,200
+Everyone: X!
+
+234
+00:14:15,450 --> 00:14:16,435
+Everyone: Y!
+
+235
+00:14:16,685 --> 00:14:17,644
+Everyone: Z!
+
+236
+00:14:17,894 --> 00:14:22,051
+Everyone: Now I know my A B Cs! Hooray!
+
+237
+00:14:23,251 --> 00:14:25,219
+Mia: Thank you for learning with us!
+
+238
+00:14:25,419 --> 00:14:29,674
+Elly: See you next time, little explorers! Bye-bye!
+
+239
+00:14:29,874 --> 00:14:31,186
+Everyone: Bye-bye!
+
